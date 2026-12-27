@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ankedi Shop : scotch personnalisé à votre marque</title>
+<meta name="description" content="Scotch d'emballage imprimé avec votre logo, en blanc ou en transparent. Écrivez votre nom, voyez l'aperçu et commandez.">
+<meta property="og:title" content="Ankedi Shop : scotch personnalisé à votre marque">
+<meta property="og:description" content="Scotch d'emballage imprimé avec votre logo, en blanc ou en transparent. Écrivez votre nom, voyez l'aperçu et commandez.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/red-hat-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="evite" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="large">
+    <a class="sceau" href="index.html"><img src="assets/img/logo.webp" width="300" height="344" alt=""><span>Ankedi Shop</span></a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+      <svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Principale">
+      <a href="scotch-blanc.html">Scotch blanc</a>
+      <a href="scotch-transparent.html">Scotch transparent</a>
+      <a href="index.html#etapes">Comment ça marche</a>
+      <a href="index.html#questions">Questions</a>
+      <a href="contact.html">Contact</a>
+      <a class="bouton petit" href="index.html#choisir">Commander</a>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+
+<section class="hero carton" aria-labelledby="titre">
+  <div class="large rabat-haut">
+    <div><h1 id="titre">Votre logo ferme<br> chaque colis.</h1>
+    <p>Du scotch d'emballage imprimé à votre marque, blanc ou transparent. Écrivez votre nom et regardez le carton.</p></div>
+    <div class="reperes" aria-hidden="true">
+<svg viewBox="0 0 64 72" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="square"><path d="M18 54V16M8 26l10-12 10 12M46 54V16M36 26l10-12 10 12M4 66h56"/></svg>
+<svg viewBox="0 0 64 72" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="square"><path d="M14 8h36v12c0 12-8 19-18 19s-18-7-18-19zM32 39v25M18 66h28M36 10l-6 9 8 5-6 9" stroke-linejoin="round"/></svg>
+<svg viewBox="0 0 64 72" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="square"><path d="M5 40C6 24 17 14 32 14s26 10 27 26zM32 14V8M32 40v20c0 9-13 9-13 0" stroke-linejoin="round"/></svg>
+</div>
+  </div>
+  <div class="ligne"><div class="scotch " data-scotch="" data-etat-film="blanc" aria-hidden="true"><div class="piste"></div></div><div class="rouleau" data-rouleau="blanc" aria-hidden="true"></div></div>
+  <div class="rabat-bas"><div class="large atelier">
+    <div class="champ"><label for="essai">Votre marque</label><input type="text" id="essai" data-lie="texte" maxlength="24" autocomplete="organization" placeholder="Exemple : Maison Lina"></div>
+    <fieldset class="champ moitie"><legend>Scotch</legend><div class="choix">
+      <label class="option"><input type="radio" name="film" value="blanc" data-lie="film" checked><span>Blanc</span></label>
+      <label class="option"><input type="radio" name="film" value="transparent" data-lie="film"><span>Transparent</span></label></div></fieldset>
+    <fieldset class="champ moitie"><legend>Couleur du logo</legend><div class="choix" data-encres></div></fieldset>
+    <a class="bouton" data-commander href="scotch-blanc.html#commande"><span>Commander en blanc</span></a>
+  </div></div>
+</section>
+
+<section class="bloc" id="choisir" style="padding-bottom:0">
+  <div class="large titre-bloc"><h2>Choisissez votre scotch</h2><p>Deux films, la même idée : votre marque répétée sur toute la longueur du rouleau.</p></div>
+  <div class="duo">
+    <article><a class="photo" href="scotch-blanc.html" tabindex="-1" aria-hidden="true"><img src="assets/img/scotch-blanc.webp" width="1254" height="1254" alt=""></a>
+      <div class="infos"><h3>Blanc</h3><p>Fond opaque, logo très lisible. Il se voit de loin, même sur un carton foncé.</p><span class="prix" data-prix="blanc"></span><a class="bouton " href="scotch-blanc.html">Voir le scotch blanc</a></div></article>
+    <article><a class="photo" href="scotch-transparent.html" tabindex="-1" aria-hidden="true"><img src="assets/img/scotch-transparent.webp" width="1254" height="1254" alt=""></a>
+      <div class="infos"><h3>Transparent</h3><p>Le carton reste visible, seul votre logo apparaît. L'effet d'une impression directe sur la boîte.</p><span class="prix" data-prix="transparent"></span><a class="bouton " href="scotch-transparent.html">Voir le scotch transparent</a></div></article>
+  </div>
+</section>
+
+<section class="bloc" id="comparer">
+  <div class="large titre-bloc"><h2>Sur le carton, la différence se voit</h2><p>Glissez la poignée pour passer du blanc au transparent.</p></div>
+  <div class="compare carton">
+    <div class="couches"><div class="couture"></div><div class="scotch b" data-scotch="blanc" data-etat-film="blanc" aria-hidden="true"><div class="piste"></div></div><div class="scotch t" data-scotch="transparent" data-etat-film="transparent" aria-hidden="true"><div class="piste"></div></div></div>
+    <span class="leg g">Blanc</span><span class="leg d">Transparent</span>
+    <input type="range" min="4" max="96" value="50" aria-label="Comparer le scotch blanc et le scotch transparent">
+    <div class="poignee"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></div>
+  </div>
+  <div class="large"><table class="tableau">
+    <thead><tr><td></td><th scope="col">Blanc</th><th scope="col">Transparent</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Le logo</th><td data-l="Blanc">Contraste fort, les petits détails restent lisibles.</td><td data-l="Transparent">Plus discret, la couleur se mélange un peu au carton.</td></tr>
+      <tr><th scope="row">Le carton</th><td data-l="Blanc">Caché sous la bande, le rendu est le même partout.</td><td data-l="Transparent">Visible sous le film, ses marques aussi.</td></tr>
+      <tr><th scope="row">Les couleurs</th><td data-l="Blanc">Claires ou foncées, elles gardent leur teinte.</td><td data-l="Transparent">Les couleurs foncées sont les plus nettes.</td></tr>
+    </tbody></table></div>
+</section>
+
+<section class="usage"><div class="large">
+  <figure><img src="assets/img/usage.webp" width="1040" height="960" alt="Rouleau de scotch imprimé posé sur une table devant des cartons" loading="lazy"></figure>
+  <div class="texte"><h2>Un carton simple devient le vôtre</h2>
+  <dl>
+    <div><dt>Reconnu dès la porte</dt><dd>Votre client sait qui lui écrit avant même d'ouvrir le colis.</dd></div>
+    <div><dt>Une ouverture se remarque</dt><dd>Une bande imprimée coupée puis recollée se voit : les motifs ne tombent plus en face.</dd></div>
+    <div><dt>Aucun carton à faire imprimer</dt><dd>Gardez vos cartons neutres, de toutes les tailles. Le scotch porte la marque.</dd></div>
+  </dl></div>
+</div></section>
+
+<section class="etapes-bloc" id="etapes">
+  <div class="large titre-bloc"><h2>De votre logo au rouleau</h2></div>
+  <ol class="etapes">
+    <li><b aria-hidden="true">1</b><h3>Envoyez votre marque</h3><p>Un logo si vous en avez un. Sinon votre nom suffit, on le met en forme.</p></li>
+    <li><b aria-hidden="true">2</b><h3>On confirme avec vous</h3><p>Prix, quantité, délai et livraison sont fixés ensemble sur WhatsApp.</p></li>
+    <li><b aria-hidden="true">3</b><h3>Validez l'aperçu</h3><p>Vous voyez votre scotch avant l'impression et vous donnez votre accord.</p></li>
+    <li><b aria-hidden="true">4</b><h3>Recevez vos rouleaux</h3><p>Le scotch est imprimé puis envoyé à votre adresse, prêt à coller.</p></li>
+  </ol>
+</section>
+<section class="bloc" id="questions"><div class="large faq">
+  <div class="cote"><h2>Vos questions</h2><p>Une autre question ? <a href="contact.html">Écrivez-nous</a>.</p></div>
+  <div><details><summary>Blanc ou transparent, lequel choisir ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p>Le blanc fait ressortir le logo sur tous les cartons. Le transparent laisse voir le carton et donne un résultat plus discret. Le comparateur de l'accueil montre les deux avec votre nom.</p></details>
+  <details><summary>Quel fichier dois-je envoyer pour mon logo ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p>Un PDF, un AI ou un SVG donne le trait le plus net. Une image PNG ou JPG convient aussi si elle est grande et bien nette.</p></details>
+  <details><summary>Je n'ai pas de logo, c'est possible ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p>Oui. Écrivez le nom de votre marque dans le formulaire et choisissez une écriture. L'aperçu vous montre tout de suite le résultat.</p></details>
+  <details><summary>Est-ce que je vois le résultat avant l'impression ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p>Oui. L'aperçu du site vous donne une première idée, puis nous vous envoyons l'aperçu définitif à valider.</p></details>
+  <details><summary>Combien ça coûte ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p>Le prix dépend surtout du nombre de rouleaux. Indiquez votre quantité dans le formulaire, nous vous confirmons le montant avant toute impression.</p></details>
+  <details><summary>Comment se passent le paiement et la livraison ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p>Nous convenons des deux avec vous sur WhatsApp, au moment de confirmer la commande.</p></details></div>
+</div></section>
+
+</main>
+<footer class="pied">
+  <div class="fermeture carton"><div class="large">
+    <h2>Fermez vos prochains colis à votre nom.</h2>
+    <div class="actions"><a class="bouton " href="scotch-blanc.html">Commander en blanc</a><a class="bouton clair" href="scotch-transparent.html">Commander en transparent</a></div>
+  </div></div>
+  <div class="carton"><div class="scotch " data-scotch="transparent" data-etat-film="transparent" aria-hidden="true"><div class="piste"></div></div>
+  <div class="dessous"><div class="large">
+    <div class="etiquette">
+      <img src="assets/img/logo.webp" width="300" height="344" alt="Logo Ankedi Shop" loading="lazy">
+      <div class="qui"><h3>Ankedi Shop</h3><p>Scotch d'emballage imprimé à votre marque, en blanc ou en transparent.</p></div>
+      <div><h3>Nos scotchs</h3><ul><li><a href="scotch-blanc.html">Scotch blanc</a></li><li><a href="scotch-transparent.html">Scotch transparent</a></li></ul></div>
+      <div><h3>Aide</h3><ul><li><a href="index.html#etapes">Comment ça marche</a></li><li><a href="index.html#comparer">Blanc ou transparent</a></li><li><a href="index.html#questions">Questions</a></li></ul></div>
+      <div><h3>Contact</h3><ul>
+        <li><a href="contact.html">Nous écrire</a></li>
+        <li data-contact="whatsapp" hidden><a>WhatsApp <span data-valeur></span></a></li>
+        <li data-contact="telephone" hidden><a><span data-valeur></span></a></li>
+        <li data-contact="email" hidden><a><span data-valeur></span></a></li>
+        <li data-contact="instagram" hidden><a target="_blank" rel="noopener">Instagram</a></li>
+        <li data-contact="facebook" hidden><a target="_blank" rel="noopener">Facebook</a></li>
+      </ul></div>
+    </div>
+    <div class="legal"><span>© <span data-annee>2026</span> Ankedi Shop</span></div>
+  </div></div></div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

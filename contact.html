@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Ankedi Shop</title>
+<meta name="description" content="Une question sur le scotch personnalisé ? Écrivez à Ankedi Shop.">
+<meta property="og:title" content="Contact | Ankedi Shop">
+<meta property="og:description" content="Une question sur le scotch personnalisé ? Écrivez à Ankedi Shop.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/red-hat-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="evite" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="large">
+    <a class="sceau" href="index.html"><img src="assets/img/logo.webp" width="300" height="344" alt=""><span>Ankedi Shop</span></a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+      <svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Principale">
+      <a href="scotch-blanc.html">Scotch blanc</a>
+      <a href="scotch-transparent.html">Scotch transparent</a>
+      <a href="index.html#etapes">Comment ça marche</a>
+      <a href="index.html#questions">Questions</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <a class="bouton petit" href="index.html#choisir">Commander</a>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+
+<section class="contact carton"><div class="large">
+  <div class="texte"><h1>Parlons de vos colis</h1><p>Une question sur une quantité, un logo ou une couleur ? Laissez votre message, la conversation continue sur WhatsApp.</p>
+    <ul>
+      <li data-contact="whatsapp" hidden><b>WhatsApp</b><a data-valeur></a></li>
+      <li data-contact="telephone" hidden><b>Téléphone</b><a data-valeur></a></li>
+      <li data-contact="email" hidden><b>E-mail</b><a data-valeur></a></li>
+      <li data-contact="adresse" hidden><b>Adresse</b><span data-valeur></span></li>
+    </ul>
+    <p>Pour commander, passez par la page du <a href="scotch-blanc.html#commande">scotch blanc</a> ou du <a href="scotch-transparent.html#commande">scotch transparent</a> : vous y verrez votre aperçu.</p></div>
+  <div class="commande">
+    <form data-type="contact" novalidate>
+      <div class="champ"><label for="nom">Nom complet</label><input type="text" id="nom" autocomplete="name" aria-describedby="nom-err"><span class="err" id="nom-err" role="alert"></span></div>
+      <div class="champ"><label for="telephone">Téléphone</label><input type="tel" id="telephone" autocomplete="tel" inputmode="tel" placeholder="0550 12 34 56" aria-describedby="telephone-err"><span class="err" id="telephone-err" role="alert"></span></div>
+      <div class="champ"><label for="message">Votre message</label><textarea id="message" rows="6" aria-describedby="message-err"></textarea><span class="err" id="message-err" role="alert"></span></div>
+      <button class="bouton" type="submit">Envoyer sur WhatsApp</button>
+    </form>
+    <div class="fin" id="fin" tabindex="-1" hidden>
+          <h2>Votre message est prêt</h2>
+          <p data-avec-numero>Dernière étape : appuyez sur Envoyer dans WhatsApp. Si la conversation ne s'est pas ouverte, utilisez le bouton.</p>
+          
+          <p class="alerte" data-sans-numero hidden>Le numéro WhatsApp de la boutique n'est pas encore réglé. Ajoutez-le dans <code>js/config.js</code>.</p>
+          <dl></dl>
+          <div class="actions"><a class="bouton" data-ouvrir target="_blank" rel="noopener">Ouvrir WhatsApp</a><button type="button" class="lien" data-copier><span>Copier le message</span></button><button type="button" class="lien" data-modifier>Modifier</button></div>
+        </div>
+  </div>
+</div></section>
+</main>
+<footer class="pied">
+  <div class="fermeture carton"><div class="large">
+    <h2>Fermez vos prochains colis à votre nom.</h2>
+    <div class="actions"><a class="bouton " href="scotch-blanc.html">Commander en blanc</a><a class="bouton clair" href="scotch-transparent.html">Commander en transparent</a></div>
+  </div></div>
+  <div class="carton"><div class="scotch " data-scotch="transparent" data-etat-film="transparent" aria-hidden="true"><div class="piste"></div></div>
+  <div class="dessous"><div class="large">
+    <div class="etiquette">
+      <img src="assets/img/logo.webp" width="300" height="344" alt="Logo Ankedi Shop" loading="lazy">
+      <div class="qui"><h3>Ankedi Shop</h3><p>Scotch d'emballage imprimé à votre marque, en blanc ou en transparent.</p></div>
+      <div><h3>Nos scotchs</h3><ul><li><a href="scotch-blanc.html">Scotch blanc</a></li><li><a href="scotch-transparent.html">Scotch transparent</a></li></ul></div>
+      <div><h3>Aide</h3><ul><li><a href="index.html#etapes">Comment ça marche</a></li><li><a href="index.html#comparer">Blanc ou transparent</a></li><li><a href="index.html#questions">Questions</a></li></ul></div>
+      <div><h3>Contact</h3><ul>
+        <li><a href="contact.html">Nous écrire</a></li>
+        <li data-contact="whatsapp" hidden><a>WhatsApp <span data-valeur></span></a></li>
+        <li data-contact="telephone" hidden><a><span data-valeur></span></a></li>
+        <li data-contact="email" hidden><a><span data-valeur></span></a></li>
+        <li data-contact="instagram" hidden><a target="_blank" rel="noopener">Instagram</a></li>
+        <li data-contact="facebook" hidden><a target="_blank" rel="noopener">Facebook</a></li>
+      </ul></div>
+    </div>
+    <div class="legal"><span>© <span data-annee>2026</span> Ankedi Shop</span></div>
+  </div></div></div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
