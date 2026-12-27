@@ -4,6 +4,10 @@
   const C = window.ANKEDI || {};
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  // Vide un élément puis y met les nouveaux (replaceChildren manque sur les vieux téléphones)
+  const remplir = (el, ...enfants) => { el.textContent = ""; el.append(...enfants); };
+  // Navigateur intégré à Messenger, Facebook ou Instagram
+  const integre = /FBAN|FBAV|FB_IAB|Instagram/i.test(navigator.userAgent);
   const encres = C.encres && C.encres.length ? C.encres : [{ nom: "Bleu", code: "#14208a" }];
   const STYLES = { moderne: "Moderne", classique: "Classique", manuscrit: "Manuscrit" };
   const FILMS = { blanc: "blanc", transparent: "transparent" };
@@ -53,7 +57,7 @@
       el.style.color = encres[etat.encre].code;
       const piste = $(".piste", el), modele = motif(), frag = document.createDocumentFragment();
       for (let i = 0; i < 20; i++) frag.append(modele.cloneNode(true));
-      piste.replaceChildren(frag);
+      remplir(piste, frag);
     }
     for (const a of $$("[data-commander]")) {
       a.href = `scotch-${etat.film}.html#commande`;
@@ -115,7 +119,7 @@
   function synchro() {
     for (const c of $$("[data-lie]")) {
       const k = c.dataset.lie;
-      if (c.type === "radio") c.checked = String(etat[k]) === c.value;
+      if (c.type === "radio") { c.checked = String(etat[k]) === c.value; c.parentNode.classList.toggle("choisi", c.checked); }
       else if (k === "texte" && c.value !== etat.texte) c.value = etat.texte;
     }
   }
@@ -254,7 +258,7 @@
     const num = (C.whatsapp || "").replace(/\D/g, "");
     const url = `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
     const fin = $("#fin"), dl = $("dl", fin);
-    dl.replaceChildren(...lignes.map(([k, v]) => {
+    remplir(dl, ...lignes.map(([k, v]) => {
       const d = document.createElement("div"), a = document.createElement("dt"), b = document.createElement("dd");
       a.textContent = k; b.textContent = v; d.append(a, b); return d;
     }));
@@ -270,7 +274,9 @@
     $("[data-modifier]", fin).onclick = () => { fin.hidden = true; f.hidden = false; $("input", f).focus(); };
     f.hidden = true; fin.hidden = false; fin.focus({ preventScroll: true });
     fin.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
-    if (num) window.open(url, "_blank", "noopener");
+    // Messenger bloque les nouveaux onglets : on y ouvre WhatsApp dans la même page
+    if (num && integre) location.href = url;
+    else if (num) window.open(url, "_blank", "noopener");
   }
 
   /* ---------- Menu mobile ---------- */
@@ -287,7 +293,7 @@
 
   /* Barre « Commander » sur mobile : cachée quand le formulaire est à l'écran */
   const barre = $(".barre"), cible = $("#commande");
-  if (barre && cible) new IntersectionObserver(([e]) => barre.classList.toggle("cachee", e.isIntersecting), { rootMargin: "-10% 0px -10% 0px" }).observe(cible);
+  if (barre && cible && "IntersectionObserver" in window) new IntersectionObserver(([e]) => barre.classList.toggle("cachee", e.isIntersecting), { rootMargin: "-10% 0px -10% 0px" }).observe(cible);
 
   peindre(); synchro();
 })();
